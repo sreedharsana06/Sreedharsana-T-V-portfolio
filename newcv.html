@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sreedharsana Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #4a90e2;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #4a90e2;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            color: #4a90e2;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: #4a90e2;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .project-card a:hover {
+            background: #333;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header {
+                font-size: 14px;
+            }
+        }
+       .linkedin-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #0077b5;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.linkedin-btn:hover {
+    background: #005582;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sreedharsana T V</h1>
+    <p>19 Years Old | BTech Computer Science Student</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Sreedharsana T V, a 19-year-old BTech Computer Science student.
+            I am passionate about programming and interested in developing simple and useful applications.
+            I am constantly learning new technologies and improving my problem-solving skills.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Languages Known</h2>
+        <ul>
+            <li>Python</li>
+            <li>C Programming</li>
+            <li>Java</li>
+            <li>Html</li>
+        </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Project</h2>
+
+        <div class="projects">
+
+            <div class="project-card">
+                <h3>Python  Project</h3>
+                <p>
+                    Developed a program using python program. Click below to view the code and output.
+                </p>
+                <a href="https://www.programiz.com/online-compiler/8X1wt3uxzQGot" target="_blank">
+                    View Project
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: sreedharsana06@gmail.com</p>
+        <p>Phone: 9961773511</p>
+        <a href="https://www.linkedin.com/in/sreedharsana-t-v-005123351" target="_blank" class="linkedin-btn">
+        Connect on LinkedIn
+    </a>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Sreedharsana T V</p>
+</footer>
+
+</body>
+</html>
